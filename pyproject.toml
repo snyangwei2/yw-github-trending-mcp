@@ -44,9 +44,9 @@ dev = [
 github-trending-mcp = "github_trending_mcp.server:main"
 
 [project.urls]
-Homepage = "https://github.com/snyangwei2/github-trending-mcp"
-Repository = "https://github.com/snyangwei2/github-trending-mcp"
-Issues = "https://github.com/snyangwei2/github-trending-mcp/issues"
+Homepage = "https://github.com/snyangwei2/yw-github-trending-mcp"
+Repository = "https://github.com/snyangwei2/yw-github-trending-mcp"
+Issues = "https://github.com/snyangwei2/yw-github-trending-mcp/issues"
 
 [tool.black]
 line-length = 100

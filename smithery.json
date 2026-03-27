@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "author": "snyangwei2",
   "license": "MIT",
-  "homepage": "https://github.com/snyangwei2/github-trending-mcp",
+  "homepage": "https://github.com/snyangwei2/yw-github-trending-mcp",
   "categories": ["development", "search", "github"],
   "tags": ["github", "trending", "mcp", "skills", "repositories"],
   "runtime": "python",

@@ -22,7 +22,7 @@ pip install yw-github-trending-mcp
 ### From Source
 
 ```bash
-git clone https://github.com/yourusername/github-trending-mcp.git
+git clone https://github.com/snyangwei2/yw-github-trending-mcp.git
 cd github-trending-mcp
 pip install -e .
 ```
@@ -109,7 +109,7 @@ Found 3 repositories matching keywords: mcp, model context protocol, skill
 ### Setup
 
 ```bash
-git clone https://github.com/yourusername/github-trending-mcp.git
+git clone https://github.com/snyangwei2/yw-github-trending-mcp.git
 cd github-trending-mcp
 pip install -e ".[dev]"
 ```
