@@ -1,0 +1,36 @@
+{
+  "name": "github-trending-mcp",
+  "displayName": "GitHub Trending",
+  "description": "Discover trending GitHub repositories with keyword filtering, focused on MCP and skill-related projects",
+  "version": "1.0.0",
+  "author": "Your Name",
+  "license": "MIT",
+  "homepage": "https://github.com/yourusername/github-trending-mcp",
+  "categories": ["development", "search", "github"],
+  "tags": ["github", "trending", "mcp", "skills", "repositories"],
+  "runtime": "python",
+  "minVersion": "3.10",
+  "installation": {
+    "command": "pip install github-trending-mcp",
+    "config": {
+      "macOS": {
+        "command": "python",
+        "args": ["-m", "github_trending_mcp"]
+      },
+      "windows": {
+        "command": "cmd",
+        "args": ["/c", "python", "-m", "github_trending_mcp"]
+      },
+      "linux": {
+        "command": "python",
+        "args": ["-m", "github_trending_mcp"]
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "get_trending_repos",
+      "description": "Get trending GitHub repositories filtered by keywords"
+    }
+  ]
+}
