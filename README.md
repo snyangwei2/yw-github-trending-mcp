@@ -16,7 +16,7 @@ A Model Context Protocol (MCP) server that fetches GitHub trending repositories 
 ### From PyPI
 
 ```bash
-pip install github-trending-mcp
+pip install yw-github-trending-mcp
 ```
 
 ### From Source

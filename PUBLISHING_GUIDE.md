@@ -1,4 +1,4 @@
-# 📦 Publishing Guide - github-trending-mcp
+# 📦 Publishing Guide - yw-github-trending-mcp
 
 Complete guide to publish your MCP server to PyPI and Smithery marketplace.
 
@@ -7,7 +7,7 @@ Complete guide to publish your MCP server to PyPI and Smithery marketplace.
 ## 🎯 Current Status
 
 ✅ **Code Complete** - All 135 tests passing
-✅ **Git Repository** - https://github.com/snyangwei2/github-trending-mcp
+✅ **Git Repository** - https://github.com/snyangwei2/yw-github-trending-mcp
 ✅ **Package Built** - `dist/` directory ready
 ✅ **Local Testing** - Installation verified
 
@@ -29,7 +29,7 @@ Complete guide to publish your MCP server to PyPI and Smithery marketplace.
 2. Go to: **Account Settings** → **API tokens**
 3. Click **"Add API token"**
 4. Settings:
-   - **Token name**: `github-trending-mcp-upload`
+   - **Token name**: `yw-github-trending-mcp-upload`
    - **Scope**: "Entire account" (for first-time publish)
 5. **IMPORTANT**: Copy the token immediately (format: `pypi-AgEIcH...`)
 6. You won't be able to see it again!
@@ -57,7 +57,7 @@ Replace `pypi-PASTE_YOUR_TOKEN_HERE` with your actual token.
 ### Option A: Using the Automated Script (Recommended)
 
 ```bash
-cd /Users/tal/works/github-trending-mcp
+cd /Users/tal/works/yw-github-trending-mcp
 
 # Run the publish script
 ./scripts/publish.sh
@@ -72,7 +72,7 @@ The script will:
 ### Option B: Manual Publishing
 
 ```bash
-cd /Users/tal/works/github-trending-mcp
+cd /Users/tal/works/yw-github-trending-mcp
 
 # 1. Final test run
 pytest -v
@@ -90,13 +90,13 @@ Wait 2-5 minutes for PyPI to process, then:
 
 ```bash
 # Check the package page
-open https://pypi.org/project/github-trending-mcp/
+open https://pypi.org/project/yw-github-trending-mcp/
 
 # Test installation in a clean environment
 python -m venv test_env
 source test_env/bin/activate  # or `test_env\Scripts\activate` on Windows
-pip install github-trending-mcp
-github-trending-mcp --help
+pip install yw-github-trending-mcp
+yw-github-trending-mcp --help
 deactivate
 ```
 
@@ -115,13 +115,13 @@ Ensure your package is live on PyPI first (Step 2 complete).
    - (Check Smithery documentation for the exact submission process)
 
 2. **Fill in the Form**
-   - **Package Name**: `github-trending-mcp`
-   - **PyPI URL**: `https://pypi.org/project/github-trending-mcp/`
-   - **GitHub Repository**: `https://github.com/snyangwei2/github-trending-mcp`
+   - **Package Name**: `yw-github-trending-mcp`
+   - **PyPI URL**: `https://pypi.org/project/yw-github-trending-mcp/`
+   - **GitHub Repository**: `https://github.com/snyangwei2/yw-github-trending-mcp`
    - **Description**: "Discover trending GitHub repositories with keyword filtering, focused on MCP and skill-related projects"
 
 3. **Upload Metadata**
-   - Upload file: `/Users/tal/works/github-trending-mcp/smithery.json`
+   - Upload file: `/Users/tal/works/yw-github-trending-mcp/smithery.json`
 
 4. **Submit for Review**
    - Review time: Usually 1-3 business days
@@ -264,8 +264,8 @@ This opens a web interface to test tools manually.
 - [ ] Tests passing: `pytest -v`
 - [ ] Package checked: `twine check dist/*`
 - [ ] Uploaded to PyPI: `twine upload dist/*`
-- [ ] Verified on PyPI: https://pypi.org/project/github-trending-mcp/
-- [ ] Tested installation: `pip install github-trending-mcp`
+- [ ] Verified on PyPI: https://pypi.org/project/yw-github-trending-mcp/
+- [ ] Tested installation: `pip install yw-github-trending-mcp`
 - [ ] Submitted to Smithery
 - [ ] Claude Desktop configured
 - [ ] Tested in Claude Desktop
@@ -278,13 +278,13 @@ This opens a web interface to test tools manually.
 - **PyPI Issues**: https://pypi.org/help/
 - **Smithery Support**: Check Smithery documentation
 - **MCP Protocol**: https://modelcontextprotocol.io/
-- **GitHub Issues**: https://github.com/snyangwei2/github-trending-mcp/issues
+- **GitHub Issues**: https://github.com/snyangwei2/yw-github-trending-mcp/issues
 
 ---
 
 ## 🎓 What You've Built
 
-**github-trending-mcp** is a production-ready MCP server that:
+**yw-github-trending-mcp** is a production-ready MCP server that:
 
 ✨ Scrapes GitHub Trending pages
 ✨ Filters by intelligent keywords (mcp, skill, etc.)

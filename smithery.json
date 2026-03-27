@@ -1,5 +1,5 @@
 {
-  "name": "github-trending-mcp",
+  "name": "yw-github-trending-mcp",
   "displayName": "GitHub Trending",
   "description": "Discover trending GitHub repositories with keyword filtering, focused on MCP and skill-related projects",
   "version": "1.0.0",
@@ -11,7 +11,7 @@
   "runtime": "python",
   "minVersion": "3.10",
   "installation": {
-    "command": "pip install github-trending-mcp",
+    "command": "pip install yw-github-trending-mcp",
     "config": {
       "macOS": {
         "command": "python",
