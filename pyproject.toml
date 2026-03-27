@@ -11,7 +11,7 @@ requires-python = ">=3.10"
 license = "MIT"
 keywords = ["mcp", "github", "trending", "model-context-protocol"]
 authors = [
-    { name = "Your Name", email = "your.email@example.com" }
+    { name = "snyangwei2", email = "snyangwei2@users.noreply.github.com" }
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -44,9 +44,9 @@ dev = [
 github-trending-mcp = "github_trending_mcp.server:main"
 
 [project.urls]
-Homepage = "https://github.com/yourusername/github-trending-mcp"
-Repository = "https://github.com/yourusername/github-trending-mcp"
-Issues = "https://github.com/yourusername/github-trending-mcp/issues"
+Homepage = "https://github.com/snyangwei2/github-trending-mcp"
+Repository = "https://github.com/snyangwei2/github-trending-mcp"
+Issues = "https://github.com/snyangwei2/github-trending-mcp/issues"
 
 [tool.black]
 line-length = 100
