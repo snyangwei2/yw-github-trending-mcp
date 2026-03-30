@@ -83,10 +83,10 @@ async def serve() -> None:
     Sets up the server, registers tool listing and calling handlers,
     and runs via stdio transport.
     """
-    server = Server("github-trending-mcp")
+    server = Server("yw-github-trending-mcp")
     scraper = GitHubScraperService()
 
-    logger.info("Initializing github-trending-mcp server")
+    logger.info("Initializing yw-github-trending-mcp server")
 
     @server.list_tools()
     async def list_tools() -> list[Tool]:
