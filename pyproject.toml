@@ -41,7 +41,7 @@ dev = [
 ]
 
 [project.scripts]
-github-trending-mcp = "github_trending_mcp.server:main"
+yw-github-trending-mcp = "github_trending_mcp.server:main"
 
 [project.urls]
 Homepage = "https://github.com/snyangwei2/yw-github-trending-mcp"
