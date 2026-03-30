@@ -2,7 +2,7 @@
   "name": "yw-github-trending-mcp",
   "displayName": "GitHub Trending",
   "description": "Discover trending GitHub repositories with keyword filtering, focused on MCP and skill-related projects",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "author": "snyangwei2",
   "license": "MIT",
   "homepage": "https://github.com/snyangwei2/yw-github-trending-mcp",
